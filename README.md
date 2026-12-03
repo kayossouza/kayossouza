@@ -22,7 +22,7 @@ I mentor software engineers who want to work for companies abroad. Start with a 
 - **Payments at Yooga:** led a platform that processed US$70M+ across 6M+ transactions and 4,300+ merchants.
 - **Nike:** built the Asset Library that serves 16M+ digital assets across Nike's global organization.
 - **Topo Contábil:** co-founder; paying B2B customers in the first year, 2,400+ automated test files.
-- **23,000+ contributions on GitHub in the last year.**
+- **37,000+ contributions on GitHub in the last year.**
 
 ### Tech stack
 
