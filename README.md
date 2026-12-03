@@ -41,17 +41,19 @@ I mentor software engineers who want to work for companies abroad. Start with a 
 
 ### 2026 on GitHub
 
+[![GitHub streak](https://streak-stats.demolab.com?user=kayossouza&theme=dark)](https://github.com/kayossouza)
+
 [![GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=kayossouza&theme=0)](https://git-wrapped.com/2026/kayossouza)
 
 ### Open source
 
 If one of these helps you, a star helps it reach more people.
 
-- [isoplan](https://github.com/kayossouza/isoplan): draw any system as an isometric floor plan in React, with the path each request takes. Try it at [isoplan.kinho.dev](https://isoplan.kinho.dev). [★ Star](https://github.com/kayossouza/isoplan)
-- [brain-template](https://github.com/kayossouza/brain-template): a second brain in Obsidian, run by Claude Code. [★ Star](https://github.com/kayossouza/brain-template)
-- [deck-engine](https://github.com/kayossouza/deck-engine): slides in plain HTML, CSS and JS, no build step. Demo at [deck.kinho.dev](https://deck.kinho.dev). [★ Star](https://github.com/kayossouza/deck-engine)
-- [sigil-protocol](https://github.com/kayossouza/sigil-protocol): an open identity layer for AI agents. [★ Star](https://github.com/kayossouza/sigil-protocol)
-- [railway-sentry](https://github.com/kayossouza/railway-sentry) and [railway-elk](https://github.com/kayossouza/railway-elk): self-hosted errors, logs and traces on Railway. [★ Star sentry](https://github.com/kayossouza/railway-sentry) · [★ Star elk](https://github.com/kayossouza/railway-elk)
+- [isoplan](https://github.com/kayossouza/isoplan): draw any system as an isometric floor plan in React, with the path each request takes. Try it at [isoplan.kinho.dev](https://isoplan.kinho.dev). [![stars](https://img.shields.io/github/stars/kayossouza/isoplan?style=social)](https://github.com/kayossouza/isoplan)
+- [brain-template](https://github.com/kayossouza/brain-template): a second brain in Obsidian, run by Claude Code. [![stars](https://img.shields.io/github/stars/kayossouza/brain-template?style=social)](https://github.com/kayossouza/brain-template)
+- [deck-engine](https://github.com/kayossouza/deck-engine): slides in plain HTML, CSS and JS, no build step. Demo at [deck.kinho.dev](https://deck.kinho.dev). [![stars](https://img.shields.io/github/stars/kayossouza/deck-engine?style=social)](https://github.com/kayossouza/deck-engine)
+- [sigil-protocol](https://github.com/kayossouza/sigil-protocol): an open identity layer for AI agents. [![stars](https://img.shields.io/github/stars/kayossouza/sigil-protocol?style=social)](https://github.com/kayossouza/sigil-protocol)
+- [railway-sentry](https://github.com/kayossouza/railway-sentry) and [railway-elk](https://github.com/kayossouza/railway-elk): self-hosted errors, logs and traces on Railway. [![stars](https://img.shields.io/github/stars/kayossouza/railway-sentry?style=social)](https://github.com/kayossouza/railway-sentry) · [![stars](https://img.shields.io/github/stars/kayossouza/railway-elk?style=social)](https://github.com/kayossouza/railway-elk)
 
 ### Latest writing
 
