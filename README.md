@@ -43,7 +43,7 @@ I mentor software engineers who want to work for companies abroad. Start with a 
 
 [![GitHub streak](https://streak-stats.demolab.com?user=kayossouza&theme=dark)](https://github.com/kayossouza)
 
-[![GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=kayossouza&theme=0)](https://git-wrapped.com/2026/kayossouza)
+[![GitHub Wrapped 2026](assets/git-wrapped-2026.png)](https://git-wrapped.com/2026/kayossouza)
 
 ### Open source
 
