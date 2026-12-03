@@ -2,7 +2,7 @@
 
 # Kayo Souza
 
-[![viberank](https://www.viberank.app/api/badge/kayossouza)](https://www.viberank.app/profile/kayossouza)
+[![viberank](https://www.viberank.app/api/badge/kayossouza?style=v2)](https://www.viberank.app/profile/kayossouza)
 
 Tech Lead of the nearshore team on Care Agent, Experity's LLM agent for US urgent care, running under HIPAA. Co-founder of [Topo Contábil](https://topocontabil.com.br). 8+ years building payments, healthtech and AI products. Based in Vitória, Brazil, working remotely with US teams.
 
